@@ -1,0 +1,20 @@
+"chapter01/Chapter 1 - Introduction to Language Models.ipynb"
+  h_19a015edaf416b 54,180
+"chapter02/Chapter 2 - Tokens and Token Embeddings.ipynb"
+  h_19a015edaf416b 49,3370
+"chapter04/Chapter 4 - Text Classification.ipynb"
+  h_19a015edaf416b 49,1099
+"chapter12/Chapter 12 - Fine-tuning Generation Models.ipynb"
+  h_19a015edaf416b 48,1983
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.0",
+  "base_commit_sha": "17a0736e659449c70fea1913b82decc8e6d58f17",
+  "prompts": {},
+  "humans": {
+    "h_19a015edaf416b": {
+      "author": "shalk(xiao kun) <xshalk@outlook.com>"
+    }
+  }
+}
